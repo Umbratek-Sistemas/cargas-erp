@@ -4,7 +4,7 @@ Web system to manage cargo, clients and carriers, with invoice (NF) linking, fin
 
 **Stack:** PHP 8+ · CodeIgniter 4.7 · MySQL · Bootstrap 5 · Vanilla JavaScript
 
-> Versão em português: [README.md](README.md)
+
 
 ---
 
